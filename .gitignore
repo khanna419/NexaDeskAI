@@ -1,0 +1,4 @@
+*.exe
+build/
+data/logs.txt
+.vscode/

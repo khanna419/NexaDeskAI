@@ -1,0 +1,18 @@
+# Set to true if you want Windows text-to-speech using PowerShell.
+enable_tts=false
+
+# Minimum confidence required before an AI-translated command is auto-run.
+ai_confidence_threshold=0.58
+
+# You can update these paths on your own laptop if needed.
+# Example:
+# app.chrome=C:\Program Files\Google\Chrome\Application\chrome.exe
+# app.spotify=C:\Users\YourName\AppData\Roaming\Spotify\Spotify.exe
+app.chrome=chrome
+app.spotify=spotify
+app.vscode=code
+app.calculator=calc
+app.notepad=notepad
+app.edge=msedge
+app.terminal=wt
+app.powershell=powershell

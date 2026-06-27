@@ -1,0 +1,73 @@
+# label|command_template|training phrase
+HELP|help|show commands
+HELP|help|what can you do
+HELP|help|i need help
+HELP|help|list all features
+SHOW_TIME|time|what time is it
+SHOW_TIME|time|tell me the current time
+SHOW_TIME|time|show time
+SHOW_TIME|time|clock now
+SHOW_DATE|date|what is today's date
+SHOW_DATE|date|show date
+SHOW_DATE|date|tell me the date
+SHOW_DATE|date|current date please
+OPEN_SITE|open site {query}|open google.com
+OPEN_SITE|open site {query}|visit github
+OPEN_SITE|open site {query}|go to linkedin
+OPEN_SITE|open site {query}|launch website youtube.com
+OPEN_APP|open app {query}|open notepad
+OPEN_APP|open app {query}|launch calculator
+OPEN_APP|open app {query}|start chrome
+OPEN_APP|open app {query}|run spotify
+APP_SEARCH|apps {query}|find apps chrome
+APP_SEARCH|apps {query}|search applications visual studio
+APP_SEARCH|apps {query}|list programs for terminal
+APP_SEARCH|apps {query}|show app matches for calculator
+SMART_SEARCH|search {query}|search my notes for interview
+SMART_SEARCH|search {query}|find local memory about project review
+SMART_SEARCH|search {query}|look up jarvis notes for assignment
+SMART_SEARCH|search {query}|search memory for cnn notes
+GOOGLE_SEARCH|google {query}|google dbms normalization
+GOOGLE_SEARCH|google {query}|search for react hooks
+GOOGLE_SEARCH|google {query}|find python opencv tutorial
+GOOGLE_SEARCH|google {query}|look up cnn architecture
+YOUTUBE_SEARCH|youtube {query}|youtube c++ oops tutorial
+YOUTUBE_SEARCH|youtube {query}|watch a video about pytorch
+YOUTUBE_SEARCH|youtube {query}|play machine learning lecture
+YOUTUBE_SEARCH|youtube {query}|search youtube for javascript crash course
+WIKIPEDIA_SEARCH|wiki {query}|wiki bharati vidyapeeth
+WIKIPEDIA_SEARCH|wiki {query}|wikipedia artificial intelligence
+WIKIPEDIA_SEARCH|wiki {query}|search wiki for database management system
+WIKIPEDIA_SEARCH|wiki {query}|open article about computer vision
+TAKE_NOTE|take note|take a note
+TAKE_NOTE|take note|save a note
+TAKE_NOTE|take note|write this down
+TAKE_NOTE|take note|capture a quick note
+SHOW_NOTES|show notes|show my notes
+SHOW_NOTES|show notes|display notes
+SHOW_NOTES|show notes|read saved notes
+SHOW_NOTES|show notes|open notes list
+ADD_REMINDER|remind me {datetime} - {message}|remind me 2026-03-30 18:30 to call mom
+ADD_REMINDER|remind me {datetime} - {message}|set a reminder 2026-04-01 09:00 submit assignment
+ADD_REMINDER|remind me {datetime} - {message}|notify me 2026-05-10 20:15 revise cnn notes
+ADD_REMINDER|remind me {datetime} - {message}|schedule reminder 2026-06-12 17:45 project review
+SHOW_REMINDERS|show reminders|show reminders
+SHOW_REMINDERS|show reminders|list pending reminders
+SHOW_REMINDERS|show reminders|display my reminder list
+SHOW_REMINDERS|show reminders|what reminders do i have
+SYSTEM_INFO|system info|show system info
+SYSTEM_INFO|system info|tell me ram details
+SYSTEM_INFO|system info|display processor information
+SYSTEM_INFO|system info|computer specifications
+BATTERY_STATUS|battery|battery status
+BATTERY_STATUS|battery|show battery percentage
+BATTERY_STATUS|battery|am i charging
+BATTERY_STATUS|battery|power status
+CALCULATE|calc {expression}|calculate 45/9
+CALCULATE|calc {expression}|what is 12+5
+CALCULATE|calc {expression}|solve 30*6
+CALCULATE|calc {expression}|compute 90-12
+EXIT_APP|exit|exit jarvis
+EXIT_APP|exit|quit the assistant
+EXIT_APP|exit|close program
+EXIT_APP|exit|goodbye jarvis
