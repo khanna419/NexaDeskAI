@@ -1,4 +1,4 @@
-# JarvisCppPro AI
+# NexaDeskAI
 
 An AI-enhanced C++ desktop assistant that combines command automation, file-based persistence, reminders, note management, and a lightweight local NLP intent engine.
 
@@ -129,19 +129,6 @@ python scripts/evaluate_ai_intents.py
 
 The script performs leave-one-out validation on the examples in `data/ai_intents.csv` and reports classifier accuracy plus any misclassifications.
 
-## Resume Title
-
-**AI-Powered Desktop Assistant using C++, NLP, and Python**
-
-## Resume Bullets
-
-- Enhanced a modular C++ desktop assistant with a local NLP intent engine that maps natural language requests to executable automation commands using confidence scoring.
-- Built a fuzzy AI app launcher that resolves user-friendly names such as `vs code`, `calculator`, or `chrome` through aliases, configuration, and Windows Start Menu shortcut discovery.
-- Added terminal-returning smart search across notes, reminders, and README content, providing ranked results without forcing every query into a browser.
-- Implemented AI-style note summarization and task extraction using tokenization, term weighting, and file-based persistence across notes, reminders, logs, and configuration data.
-- Built a Python evaluation utility to validate intent classification quality, connecting the C++ application to an AI/ML workflow aligned with practical QA and testing.
-- Improved maintainability through separation of concerns across assistant logic, command parsing, AI inference, reminders, logging, configuration, and utility modules.
-
 ## Technical Problem I Solved
 
 The hardest technical problem was converting messy natural language into reliable desktop actions without making the assistant unsafe or unpredictable. A normal rule-based parser only works when the user types exact commands like `youtube c++ tutorial`, but real users say things like `ai open vs code`, `ai find apps chrome`, `search my notes for interview`, or `ai remind me 2026-03-30 18:30 to revise cnn notes`.
@@ -151,3 +138,15 @@ I solved this by adding a separate AI intent layer. The `AIEngine` uses direct N
 ## Why I Am Proud Of It
 
 I am proud of this project because it connects systems programming with AI in a practical way. Instead of building a demo-only chatbot, I integrated AI into a working C++ automation tool with logging, reminders, notes, configuration, and testing support. It shows that I can take an existing codebase, identify a real limitation, design a modular solution, and improve the user experience without sacrificing reliability.
+
+## Download and Run
+
+Download the latest release from:
+
+https://github.com/khanna419/NexaDeskAI/releases
+
+Steps:
+1. Download `NexaDeskAI-v1.0.0.zip`
+2. Extract the ZIP
+3. Open the extracted folder
+4. Double-click `jarvis.exe`
